@@ -33,3 +33,7 @@ This snapshot is a v1.7 candidate; final reinstall/resume acceptance is pending.
 ## Store candidate work
 
 `feature/store-readiness` is not installed or certified. Include `service/server.test.mjs` in checks. Deep-link IDs and actual device acceptance are specified in `docs/store/DEVICE_ACCEPTANCE.md`. Never replace pending native gates with simulator claims, ship a shared household helper credential, or silently broaden preview source/network limits. Public gateway and policy drafts require deployment facts and publisher inputs.
+
+## Impeccable UI workflow
+
+For UI implementation or review, follow [IMPECCABLE.md](IMPECCABLE.md) and the repository-local `.agents/skills/impeccable/SKILL.md`. Read established product/design context first; use scoped shape, critique and platform-appropriate audit passes. Existing safety, privacy, SEO, editorial, test and deployment rules remain binding. For non-UI work, use conditional guidance rather than creating a UI task.

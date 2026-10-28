@@ -13,3 +13,10 @@ secrets/
 *.pem
 *.key
 .DS_Store
+
+# Impeccable local engine and per-developer state
+.agents/skills/impeccable/scripts/bin/
+.impeccable/config.local.json
+.impeccable/cache/
+.impeccable/hook.cache.json
+.impeccable/hook.pending.json
