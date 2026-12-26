@@ -37,3 +37,16 @@ This snapshot is a v1.7 candidate; final reinstall/resume acceptance is pending.
 ## Impeccable UI workflow
 
 For UI implementation or review, follow [IMPECCABLE.md](IMPECCABLE.md) and the repository-local `.agents/skills/impeccable/SKILL.md`. Read established product/design context first; use scoped shape, critique and platform-appropriate audit passes. Existing safety, privacy, SEO, editorial, test and deployment rules remain binding. For non-UI work, use conditional guidance rather than creating a UI task.
+
+## UI quality and simplification
+
+Apply this alongside established product, design, safety and verification rules; it is not authorization for a redesign, deployment, or release.
+
+- Understand the audience and task before changing a surface. Review existing components and credible, relevant design references; prioritize a concrete usability problem, not a fashionable look.
+- Edit copy and visual chrome for purpose: remove duplication and unnecessary labels, excessive cards, decorative badges or effects. Keep essential disclosure, feedback, affordances and accessible names. Clarify the main action through hierarchy, consistent typography, spacing and existing semantic tokens/components.
+- Design for TV distance and remote input: legible typography, reliable focus restoration, directional navigation, clear selected/disabled states, and minimal steps to browse or resume. Keep captions, history, transport shortcuts, playback and account-state behavior intact; use synthetic fixtures only and never introduce private configuration.
+- Make justified improvements in small steps; get owner approval before changing structural/navigation concepts or the established design system. Do not change functionality, data, security, or brand simply for appearance.
+- Review representative TV resolutions and native focus transitions, loading/error/empty states, readability and long labels; run the existing compiler/package/behavior checks. Compare like-for-like synthetic renders before and after when permitted. Actual device/audio/video claims need authorized native hardware evidence; report unavailable checks.
+- Report what improved, who benefits, comparable evidence and open decisions. No gratuitous UI work for non-UI tasks.
+
+Principles adapted from [Karan's UI review checklist](https://x.com/itsmeekaran/status/2136545118132011385).
